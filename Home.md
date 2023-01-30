@@ -1,1 +1,1 @@
-# # Welcome to the SolidityLessons wiki!
+# Прохождение серий уроков по языку Solidity и тестировке смарт-контрактам Ethereum на YouTube
